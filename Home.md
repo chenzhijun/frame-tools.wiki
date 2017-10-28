@@ -1,9 +1,5 @@
-Spring 官方教程
 
-随着微服务的流行，Spring Boot/Cloud的崛起，Spring Source几乎再一次要成为Java的代名词。那么我们如何才能快速的学习和入门Spring呢？除了很多国内高手编写的一些教程之外，有没有更为官方的指导呢？实际上，在Spring官方网站中是有非常优秀的教程页面的：[https://spring.io/guides](https://spring.io/guides)
-
-[SpringForAll社区](http://spring4all.com)翻译小组计划组织对这部分高质量内容的翻译工作，以促进Spring这样优秀的框架在国内的发展！由衷的希望Spring大生态变得越来越强大！
-
+[SpringForAll社区](http://spring4all.com)翻译小组计划组织对[Spring 官方教程](https://spring.io/guides)的内容进行翻译工作，以促进Spring这样优秀的框架在国内的发展！由衷的希望Spring大生态变得越来越强大！
 
 作为一位 Spring 开源爱好者，您可以从此开始您的志愿者之旅。
 
