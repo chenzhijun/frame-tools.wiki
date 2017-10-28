@@ -1,5 +1,0 @@
-foot
-
-
-
-adfasfadsfdsa
